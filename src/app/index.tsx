@@ -1,4 +1,4 @@
-import { GyroscopeCard } from "@/components/gyroscope-card";
+import { LightMeter } from "@/components/light-meter";
 import { StatusBar } from "expo-status-bar";
 import React from "react";
 import { StyleSheet, View } from "react-native";
@@ -7,7 +7,7 @@ const index = () => {
   return (
     <View style={styles.container}>
       <StatusBar style="light" />
-      <GyroscopeCard />
+      <LightMeter />
     </View>
   );
 };
